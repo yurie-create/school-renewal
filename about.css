@@ -1,0 +1,69 @@
+/* Reuse the existing text-page layout; additions apply only to this page. */
+.about-page .page-hero h1 {
+  font-size: clamp(28px, 4.5vw, 60px);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.about-page .page-hero p {
+  color: #555;
+  line-height: 2;
+}
+
+.about-page .privacy-block:first-child {
+  padding-top: 0;
+}
+
+.about-page .about-philosophy {
+  color: #1a1a1a;
+  font-size: clamp(18px, 2.5vw, 24px);
+}
+
+.about-page .privacy-block ul {
+  margin-bottom: 24px;
+}
+
+.about-details {
+  font-size: 15px;
+  line-height: 2.1;
+  color: #555;
+}
+
+.about-details > div {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e8e3db;
+}
+
+.about-details > div:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.about-details dt {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.about-details dd {
+  overflow-wrap: anywhere;
+}
+
+.about-details a {
+  color: #b74714;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .about-page .privacy {
+    padding: 56px 0 80px;
+  }
+
+  .about-details > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+}
