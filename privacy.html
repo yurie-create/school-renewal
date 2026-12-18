@@ -9,15 +9,17 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="privacy.css" />
   <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sprint.css">
 </head>
 <body>
     <header class="header">
         <div class="header-inner">
       
-          <a href="#" class="logo">SIEG SPRINT SCHOOL</a>
+          <a href="/" class="logo"><b>SIEG</b> SPRINT SCHOOL</a>
       
           <nav class="nav">
             <a href="/">HOME</a>
+            <a href="about.html">私たちについて</a>
             <a href="course.html">教室概要</a>
             <a href="faq.html">よくある質問</a>
             <a href="https://lin.ee/tulySH6W" target="_blank" rel="noopener" class="nav-cta">無料体験</a>
@@ -27,16 +29,17 @@
         </div>
       </header>
 
-      <button class="hamburger">
+      <button class="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
 
-  <div class="mobile-menu">
+  <div class="mobile-menu" id="menu" inert>
 
     <a href="/">HOME</a>
+            <a href="about.html">私たちについて</a>
     <a href="course.html">教室概要</a>
     <a href="faq.html">よくある質問</a>
     <a href="https://lin.ee/tulySH6W">無料体験</a>
@@ -146,16 +149,6 @@
     <p>&copy; SIEG SPRINT SCHOOL ｜ <a href="about.html" style="color:inherit;">SIEGSPORTSについて</a> ｜ <a href="privacy.html" style="color:inherit;">プライバシーポリシー</a></p>
     </div>
   </footer>
-  <script>
-    const hamburger = document.querySelector(".hamburger");
-  const mobileMenu = document.querySelector(".mobile-menu");
-  
-  hamburger.addEventListener("click", function () {
-    this.classList.toggle("active");
-    mobileMenu.classList.toggle("active");
-  });
-    </script>
-  
-
+  <script src="school.js"></script>
 </body>
 </html>

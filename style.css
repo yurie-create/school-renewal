@@ -92,85 +92,6 @@
   /* =====================
      HERO
   ===================== */
-  .hero {
-    position: relative;
-    height: 100vh;
-    min-height: 640px;
-    overflow: hidden;
-    display: flex;
-    align-items: flex-end;
-    background: url("images/hero.webp") center center / cover no-repeat;
-  }
-  
-  .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.15) 0%,
-      rgba(0, 0, 0, 0.55) 60%,
-      rgba(0, 0, 0, 0.85) 100%
-    );
-  }
-  
-  .hero-content {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 60px 100px;
-  }
-  
-  .hero-eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 24px;
-  }
-  
-  .hero-eyebrow::before {
-    content: "";
-    display: block;
-    width: 32px;
-    height: 2px;
-    background: #f56a24;
-  }
-  
-  .hero-eyebrow span {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.22em;
-    color: #f56a24;
-    text-transform: uppercase;
-  }
-  
-  .hero h1 {
-    font-family: "Zen Old Mincho", serif;
-    font-size: clamp(40px, 5.5vw, 70px);
-    font-weight: 700;
-    line-height: 1.4;
-    letter-spacing: 0.04em;
-    color: #fff;
-    margin-bottom: 28px;
-    visibility: hidden;
-  }
-  
-  .hero-text {
-    max-width: 560px;
-    font-size: 16px;
-    line-height: 2;
-    color: rgba(255, 255, 255, 0.75);
-    margin-bottom: 44px;
-  }
-  
-  .hero-actions {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-  }
-  
   .btn-primary {
     display: inline-block;
     padding: 16px 36px;
@@ -187,26 +108,6 @@
     background: #d9561a;
     transform: translateY(-2px);
     box-shadow: 0 12px 32px rgba(245, 106, 36, 0.35);
-  }
-  
-  .hero-link {
-    font-size: 14px;
-    font-weight: 600;
-    color: rgba(255, 255, 255, 0.7);
-    letter-spacing: 0.06em;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: color 0.2s;
-  }
-  
-  .hero-link::after {
-    content: "→";
-    color: #f56a24;
-  }
-  
-  .hero-link:hover {
-    color: #fff;
   }
   
   /* =====================
@@ -424,122 +325,6 @@
     padding: 0 40px;
   }
    
-  .results-header {
-    margin-bottom: 64px;
-  }
-   
-  .results-header h2 {
-    font-family: "Zen Old Mincho", serif;
-    font-size: clamp(30px, 3.5vw, 44px);
-    font-weight: 700;
-    color: #0a0a0a;
-  }
-   
-  .results-header p {
-    font-size: 13px;
-    color: #999;
-    letter-spacing: 0.06em;
-    margin-top: 12px;
-  }
-   
-  /* メイン数字 */
-  .result-main-block {
-    background: #f56a24;
-    padding: 50px 72px;
-    margin-bottom: 2px;
-    display: flex;
-    align-items: center;
-    gap: 48px;
-    flex-wrap: wrap;
-  }
-   
-  .result-main-label {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    color: rgba(255,255,255,0.8);
-    white-space: nowrap;
-  }
-   
-  .result-main-num {
-    font-size: clamp(72px, 10vw, 120px);
-    font-weight: 800;
-    color: #fff;
-    line-height: 1;
-    letter-spacing: 0.02em;
-    white-space: nowrap;
-  }
-   
-  .result-main-unit {
-    font-size: 20px;
-    font-weight: 700;
-    color: rgba(255,255,255,0.8);
-    align-self: flex-end;
-    padding-bottom: 12px;
-    white-space: nowrap;
-  }
-
-  .result-main-desc {
-    width: 100%;
-    font-size: 15px;
-    font-weight: 600;
-    color: rgba(255,255,255,0.85);
-    letter-spacing: 0.04em;
-    line-height: 1;
-    margin-top: -24px;
-  }
-   
-  /* ビフォーアフター */
-  .result-cases {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
-    margin-bottom: 2px;
-  }
-   
-  .result-case {
-    background: #e8e4dc;
-    padding: 40px 44px;
-  }
-   
-  .result-case-before {
-    font-size: 12px;
-    color: #999;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    margin-bottom: 12px;
-  }
-   
-  .result-case-old {
-    font-size: 18px;
-    font-weight: 800;
-    color: #0a0a0a;
-    margin-bottom: 4px;
-  }
-   
-  .result-case-new {
-    font-size: 52px;
-    font-weight: 800;
-    color: #0a0a0a;
-    line-height: 1;
-    margin-bottom: 12px;
-    letter-spacing: -0.01em;
-  }
-   
-  .result-case-new span {
-    font-size: 20px;
-    font-weight: 700;
-    color: #555;
-  }
-   
-  .result-case-update {
-    font-size: 20px;
-    font-weight: 700;
-    color: #f56a24;
-    letter-spacing: 0.08em;
-  }
-   
-  
   /* 大阪4位 */
   .result-award {
     background:#f7f5f2;
@@ -564,33 +349,6 @@
     line-height: 1.9;
   }
    
-  .result-all-banner {
-    background: #f7f5f2;
-    padding: 20px 44px;
-    margin-bottom: 2px;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-  }
-   
-  .result-all-icon {
-    color: #f56a24;
-    font-size: 16px;
-    flex-shrink: 0;
-  }
-   
-  .result-all-banner p {
-    font-size: 14px;
-    font-weight: 600;
-    color: #0a0a0a;
-    letter-spacing: 0.04em;
-  }
-   
-  .result-all-banner strong {
-    color: #f56a24;
-  }
-   
-  
   /* =====================
      VOICE
   ===================== */
@@ -760,18 +518,6 @@
       display: none;
     }
    
-    .hero-content {
-      padding: 0 24px 72px;
-    }
-   
-    .hero h1 {
-      font-size: 36px;
-    }
-   
-    .hero-text {
-      font-size: 15px;
-    }
-   
     .stats-bar-inner {
       grid-template-columns: 1fr;
       padding: 0 24px;
@@ -817,34 +563,6 @@
    
     .feature-block.reverse .feature-image {
       order: 0;
-    }
-   
-    .result-cases {
-      grid-template-columns: 1fr;
-    }
-   
-    .result-main-block {
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 8px;
-      padding: 40px 24px;
-    }
-   
-    .result-main-num {
-      font-size: 64px;
-    }
-   
-    .result-main-unit {
-      font-size: 16px;
-      padding-bottom: 0;
-    }
-   
-    .result-case {
-      padding: 28px 24px;
-    }
-   
-    .result-case-arrow {
-      font-size: 22px;
     }
    
     .result-award {
@@ -998,133 +716,3 @@
     opacity: 1;
     transform: translateY(0);
   }
-   
-
- /* =====================
-   LOADING SCREEN
-===================== */
-.loading-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  
-  overflow: hidden;
-
-  transition: transform 0.7s cubic-bezier(0.76, 0, 0.24, 1);
-}
-
-.loading-screen::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-
-  background: rgba(0, 0, 0, 0.75);
-
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
- 
-.loading-screen.loading-hide {
-  transform: translateY(-100%);
-  pointer-events: none;
-}
- 
-.loading-inner {
-  position: relative;
-  z-index: 1;
-
-  width: 100%;
-  height: 220px;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.loading-text {
-  position: absolute;
-  font-family: "Zen Old Mincho", serif;
-  font-size: clamp(22px, 4vw, 60px);
-  font-weight: 700;
-  color: #fff;
-  letter-spacing: 0.12em;
-  opacity: 0;
-  filter: blur(20px);
-
-  animation:
-    textAppear 1.3s ease forwards,
-    textMove .8s ease 1.6s forwards;
-}
-
-.loading-mascot {
-  position: absolute;
-  bottom: -120px;
-  width: 170px;
-  opacity: 0;
-
-  animation: mascotRun .8s ease 2s forwards;
-}
-
-@keyframes textAppear {
-  0% {
-    opacity: 0;
-    filter: blur(20px);
-  }
-
-  100% {
-    opacity: 1;
-    filter: blur(0);
-  }
-}
-
-@keyframes textMove {
-  to {
-    transform: translateY(-90px);
-  }
-}
-
-@keyframes mascotRun {
-  0% {
-    opacity: 0;
-    transform: translateY(80px) scale(.8);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-  /* =====================
-     HERO TEXT ANIMATION
-  ===================== */
-  .hero {
-    opacity: 1;
-  }
-   
-  @keyframes heroFadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-  }
-  .hero-line {
-    display: inline-block;
-  }
-   
-  .hero-char {
-    display: inline-block;
-    opacity: 0;
-    transform: translateY(16px);
-    animation: charFadeIn 0.5s ease forwards;
-  }
-   
-  @keyframes charFadeIn {
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  
